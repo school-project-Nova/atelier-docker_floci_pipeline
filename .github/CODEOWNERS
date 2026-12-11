@@ -8,7 +8,7 @@
 /api/                    @LOGIN_API
 
 # Rôle 2 — Worker
-/worker/                 @LOGIN_WORKER
+/worker/                 @LegrandATCHOU
 
 # Rôle 3 — Plateforme
 /infra/                  @badabarro
@@ -23,3 +23,6 @@
 /docs/                   @LOGIN_API @LOGIN_WORKER @badabarro @LOGIN_OPS
 /tests/                  @LOGIN_API @LOGIN_WORKER @badabarro @LOGIN_OPS
 /RENDU.md                @LOGIN_API @LOGIN_WORKER @badabarro @LOGIN_OPS
+/docs/                   @LOGIN_API @LegrandATCHOU @LOGIN_INFRA @LOGIN_OPS
+/tests/                  @LOGIN_API @LegrandATCHOU @LOGIN_INFRA @LOGIN_OPS
+/RENDU.md                @LOGIN_API @LegrandATCHOU @LOGIN_INFRA @LOGIN_OPS
