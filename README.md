@@ -407,3 +407,4 @@ L'enseignant va **injecter une panne** dans votre dépôt ou votre « production
 ## 🧯 Dépannage
 
 Voir [`docs/DEPANNAGE.md`](docs/DEPANNAGE.md) : Codespaces, ports, Floci, Swarm, CI.
+
