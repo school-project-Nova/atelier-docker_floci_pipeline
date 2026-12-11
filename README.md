@@ -111,7 +111,7 @@ grep -rn "TODO(api)" .        # remplacez api par votre rôle
    - L'**auteur** ne peut pas approuver sa propre PR (GitHub ne propose alors que *Comment*) : c'est normal, il faut un **coéquipier**.
    - L'auteur choisit un relecteur : 🌐 sur la PR, *Reviewers* (colonne de droite) → un membre de l'équipe, idéalement le propriétaire du dossier dans `CODEOWNERS`. Ou 💻 `gh pr edit <n> --add-reviewer <login>`.
    - Le **relecteur** ouvre l'onglet *Files changed*, commente si besoin, puis *Review changes* → **Approve** (ou *Request changes*). Ou 💻 `gh pr review <n> --approve --body "Relu : … vérifié avec …"`.
-   - Un coéquipier n'apparaît pas dans *Reviewers* ? Il n'a pas encore **accepté l'invitation** de collaborateur (🌐 lien reçu par e-mail ou `https://github.com/<owner>/<repo>/invitations`), ou il n'a pas été invité avec le rôle **Write** (*Settings → Collaborators*).
+   - Un coéquipier n'apparaît pas dans *Reviewers* ? Il n'a pas encore **accepté l'invitation** de collaborateur (🌐 lien reçu par e-mail ou `https://github.com/school-project-Nova/atelier-docker_floci_pipeline/invitations`), ou il n'a pas été invité avec le rôle **Write** (*Settings → Collaborators*).
    - Une fois l'approbation et les checks verts, n'importe qui merge avec le bouton vert, sans contournement (💻 `gh pr merge <n> --merge --delete-branch`, **sans** `--admin`).
 
    </details>
