@@ -5,7 +5,7 @@
 # Équipe de 3 : la même personne remplace les placeholders LOGIN_INFRA et LOGIN_OPS.
 
 # Rôle 1 — API
-/api/                    @LOGIN_API
+/api/                    @PapendaryBADIANE
 
 # Rôle 2 — Worker
 /worker/                 @LOGIN_WORKER
@@ -20,6 +20,6 @@
 /observability/          @LOGIN_OPS
 
 # Fichiers communs : toute l'équipe
-/docs/                   @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/tests/                  @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
-/RENDU.md                @LOGIN_API @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+/docs/                   @PapendaryBADIANE @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+/tests/                  @PapendaryBADIANE @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
+/RENDU.md                @PapendaryBADIANE @LOGIN_WORKER @LOGIN_INFRA @LOGIN_OPS
